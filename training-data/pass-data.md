@@ -2,12 +2,12 @@
 
 ## Purpose and Use
 
-This file is intended as training/reference content for a Learning Portal support chatbot.
+This file is intended as PASS reference content for the California POST assistant.
 
-- Keep responses focused on California POST Learning Portal, EDI, and PASS topics.
+- Support California POST topics, including the Learning Portal, EDI, and PASS.
 - Use the FAQ responses as preferred answer patterns.
 - Preserve support handoff details (phone/email/forms/links) when relevant.
-- If a request is outside scope (for example, general coding help), redirect users back to Learning Portal, EDI, or PASS support topics.
+- If a request is outside scope (for example, unrelated general coding help), explain the assistant's California POST focus.
 - If uncertain, provide the best known official contact path rather than guessing.
 
 ## FAQ

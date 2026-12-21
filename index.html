@@ -527,7 +527,7 @@
       messageForm.classList.remove('chat-complete');
       newChatButton.classList.remove('needs-attention');
       chatDiv.innerHTML = '';
-      addMessage('Hello! How can I help you with the Learning Portal today?', false);
+      addMessage('Hello! How can I help you with California POST or the Learning Portal today?', false);
       input.value = '';
       // Reset any in-flight-request UI lockout from a chat this just replaced.
       loadingDiv.hidden = true;
@@ -563,9 +563,11 @@
       const requestTimeout = setTimeout(() => requestController.abort(), 60000);
 
       try {
-        const body = activeConversationId
-          ? { message, conversationId: activeConversationId }
-          : { message };
+        const body = {
+          message,
+          ...(activeConversationId ? { conversationId: activeConversationId } : {}),
+          clientContext: { schemaVersion: 1, surface: 'lp_public', screen: 'home' }
+        };
 
         const response = await fetch(FUNCTION_URL, {
           method: 'POST',
@@ -705,7 +707,7 @@
 
     newChatButton.addEventListener('click', startNewChat);
 
-    addMessage('Hello! How can I help you with the Learning Portal today?', false);
+    addMessage('Hello! How can I help you with California POST or the Learning Portal today?', false);
   </script>
 </body>
 </html>
